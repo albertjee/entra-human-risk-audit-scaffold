@@ -1,0 +1,23 @@
+Entra Human Risk Audit — Reference Scaffold
+Observation window: 2026-03-09 to 2026-04-08
+Identities evaluated: 412
+Identities below MinSignInCount threshold: 187
+
+Concentration Band Summary
+--------------------------
+High-Concentration Candidate : 4
+Concentrated                 : 11
+Elevated                     : 38
+Low                          : 359
+
+Top 3 by CompositeBehaviorScore
+--------------------------------
+jsmith@contoso.com    | Score: 65 | Families: 3 | Band: High-Concentration Candidate
+alee@contoso.com      | Score: 44 | Families: 2 | Band: Concentrated
+bwong@contoso.com     | Score: 26 | Families: 2 | Band: Elevated
+
+Output written to: .\EntraHumanRiskAudit_Reference.csv
+Output written to: .\EntraHumanRiskAudit_Reference.json
+Audit complete.
+
+NOTE: This is illustrative sample output. The community preview scaffold produces no real tenant data.

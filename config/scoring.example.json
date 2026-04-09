@@ -1,0 +1,7 @@
+{
+  "_comment": "Illustrative scoring thresholds only. Not production values.",
+  "_calibration": "Tune against your tenant baseline before any production use.",
+  "ElevatedThreshold": 20,
+  "ConcentratedThreshold": 40,
+  "HighConcentrationThreshold": 60
+}

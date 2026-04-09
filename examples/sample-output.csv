@@ -1,0 +1,4 @@
+UserPrincipalName,DisplayName,SignInCount,MfaFrictionScore,AccessAnomalyScore,RiskDetectionScore,SignalFamilyCount,CompositeBehaviorScore,ConcentrationBand
+jsmith@contoso.com,John Smith,87,18,22,25,3,65,High-Concentration Candidate
+alee@contoso.com,Alice Lee,43,12,14,0,2,26,Elevated
+bwong@contoso.com,Bob Wong,31,0,8,0,1,8,Low

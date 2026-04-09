@@ -1,0 +1,33 @@
+[
+  {
+    "UserPrincipalName": "jsmith@contoso.com",
+    "DisplayName": "John Smith",
+    "SignInCount": 87,
+    "MfaFrictionScore": 18,
+    "AccessAnomalyScore": 22,
+    "RiskDetectionScore": 25,
+    "SignalFamilyCount": 3,
+    "CompositeBehaviorScore": 65,
+    "ConcentrationBand": "High-Concentration Candidate",
+    "EvidenceNotes": [
+      "Elevated MFA challenge-to-success ratio over 30-day window",
+      "Atypical sign-in properties detected on 4 occasions",
+      "High-severity risk detection: leaked credentials"
+    ]
+  },
+  {
+    "UserPrincipalName": "alee@contoso.com",
+    "DisplayName": "Alice Lee",
+    "SignInCount": 43,
+    "MfaFrictionScore": 12,
+    "AccessAnomalyScore": 14,
+    "RiskDetectionScore": 0,
+    "SignalFamilyCount": 2,
+    "CompositeBehaviorScore": 26,
+    "ConcentrationBand": "Elevated",
+    "EvidenceNotes": [
+      "Repeated MFA interruptions without resolution",
+      "Access from 3 atypical locations within observation window"
+    ]
+  }
+]

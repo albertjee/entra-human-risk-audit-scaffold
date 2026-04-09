@@ -1,0 +1,9 @@
+{
+  "DaysBack": 30,
+  "TopN": 50,
+  "MinSignInCount": 5,
+  "IncludeRiskDetections": true,
+  "IncludeConditionalAccessDetail": false,
+  "CsvPath": ".\\EntraHumanRiskAudit_Reference.csv",
+  "JsonPath": ".\\EntraHumanRiskAudit_Reference.json"
+}
